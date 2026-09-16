@@ -1,0 +1,6 @@
+[mcp_servers.atelier]
+command = "atelier-mcp"
+
+[mcp_servers.atelier.env]
+ATELIER_MCP_ALLOW_COMMAND = "0"
+ATELIER_MCP_LIVE = "0"

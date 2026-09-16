@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "atelier": {
+      "command": "atelier-mcp",
+      "env": {
+        "ATELIER_MCP_ALLOW_COMMAND": "0",
+        "ATELIER_MCP_LIVE": "0"
+      }
+    }
+  }
+}
