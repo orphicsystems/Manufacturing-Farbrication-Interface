@@ -1,5 +1,7 @@
 # Atelier MCP
 
+Part of **Notation Systems** — data, modelling, and visualization for physical systems.
+
 Observe-first Model Context Protocol server for **small-format atelier mills**. Token-gated rough and finish passes. Works with Claude, Grok, and Codex.
 
 This is not a factory. It is the control plane a sculptor or maker can put in front of a machine they already own — foam, plaster, wood, soapstone, limestone — so an assistant can **see** the job and **cannot** fire the spindle unless a human returns a server-minted token bound to that exact pass.
@@ -90,6 +92,18 @@ Finish stepdown 1.5 mm → `magnitude` stays open.
 Not Monumental Labs. Not a 7-axis stone cell. Not pour-cell telemetry. Not a digital twin. Not a finished sculpture.
 
 Optional CSE fields (`element_id`, `world_digest`) may be stored on a job; v0.1 does not yet refuse on disposition. See [docs/ROADMAP.md](docs/ROADMAP.md).
+
+## Related project titles
+
+[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal)
+is the existing scientific workbench;
+[Evidence and State Management (ESM)](https://github.com/giasonpooni/Evidence-and-State-Management)
+governs retained evidence and releases;
+[Geospatial Systems Compiler (GSC)](https://github.com/giasonpooni/Geospatial-Systems-Compiler),
+formerly Payload Terminal V0, is the browser presentation and visualization project.
+These links do not establish a live adapter or transfer Atelier's command authority.
+The `atelier-mcp` command, `ATELIER_MCP_*` settings, job bindings and original
+license remain unchanged by project-title updates.
 
 ## License
 
