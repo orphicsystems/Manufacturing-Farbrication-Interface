@@ -2,15 +2,19 @@
 
 ## Organization
 
-**Notation Systems Inc** is the parent organization. Its operating divisions are:
+**Notation Systems Inc** is a scientific computing and systems engineering company developing computational instruments, software, and interactive environments for understanding and building physical and virtual systems.
+
+Its development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation, and execution, from materials and machines to interactive worlds.
+
+As the parent organization, it operates through three divisions:
 
 | Division | Focus |
 | --- | --- |
-| **Notations Gaming** | Games and interactive worlds |
-| **Notations Manufacturing** | Industrial design, materials, and manufacturing systems |
-| **Notations Laboratories** | Research, scientific computing, simulation, and experimental validation |
+| **Notations Gaming** | Games, graphics, world building, interactive environments, and gameplay simulation |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication, and production systems |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials, and simulation |
 
-**Repository role:** **Notations Manufacturing** supports machine interfaces and bounded machining workflows.
+**Repository role:** **Notations Manufacturing**. Atelier MCP provides an observe-first machine interface with an in-process simulator and bounded, token-gated rough and finish passes. It is a machine-interface workload for future measurement, modelling, and execution integration. Live operation remains subject to its existing human pass tokens, operating gates, and application qualification.
 
 Observe-first Model Context Protocol server for **small-format atelier mills**. Token-gated rough and finish passes. Works with Claude, Grok, and Codex.
 
