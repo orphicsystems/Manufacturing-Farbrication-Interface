@@ -1,6 +1,16 @@
 # Atelier MCP
 
-Part of **Notation Systems** — data, modelling, and visualization for physical systems.
+## Organization
+
+**Notation Systems Inc** is the parent organization. Its operating divisions are:
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games and interactive worlds |
+| **Notations Manufacturing** | Industrial design, materials, and manufacturing systems |
+| **Notations Laboratories** | Research, scientific computing, simulation, and experimental validation |
+
+**Repository role:** **Notations Manufacturing** supports machine interfaces and bounded machining workflows.
 
 Observe-first Model Context Protocol server for **small-format atelier mills**. Token-gated rough and finish passes. Works with Claude, Grok, and Codex.
 
