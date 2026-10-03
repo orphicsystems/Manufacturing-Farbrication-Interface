@@ -48,7 +48,7 @@ Default backend is an in-process simulator. Command is off until `ATELIER_MCP_AL
 ## Install
 
 ```bash
-pip install git+https://github.com/giasonpooni/Atelier-MCP.git
+pip install git+https://github.com/atomtrapping/Atelier-MCP.git
 atelier-mcp
 ```
 
@@ -109,11 +109,11 @@ Optional CSE fields (`element_id`, `world_digest`) may be stored on a job; v0.1 
 
 ## Related project titles
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal)
+[Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal)
 is the existing scientific workbench;
-[Evidence and State Management (ESM)](https://github.com/giasonpooni/Evidence-and-State-Management)
+[Evidence and State Management (ESM)](https://github.com/atomtrapping/Notations-State-Ledger)
 governs retained evidence and releases;
-[Geospatial Systems Compiler (GSC)](https://github.com/giasonpooni/Geospatial-Systems-Compiler),
+[Geospatial Systems Compiler (GSC)](https://github.com/atomtrapping/Notations-FrameMapper-RunTime),
 formerly Payload Terminal V0, is the browser presentation and visualization project.
 These links do not establish a live adapter or transfer Atelier's command authority.
 The `atelier-mcp` command, `ATELIER_MCP_*` settings, job bindings and original

@@ -24,8 +24,8 @@ dev = ["pytest>=8.0"]
 grbl = ["pyserial>=3.5"]
 
 [project.urls]
-Homepage = "https://github.com/giasonpooni/Atelier-MCP"
-Source = "https://github.com/giasonpooni/Atelier-MCP"
+Homepage = "https://github.com/atomtrapping/Atelier-MCP"
+Source = "https://github.com/atomtrapping/Atelier-MCP"
 
 [project.scripts]
 atelier-mcp = "atelier_mcp.__main__:main"
